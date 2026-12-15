@@ -185,9 +185,10 @@ function showItem() {
   }
 
   html += '<hr>';
-  if (position > start) html += '<button onclick="previousItem()">Back</button> ';
-  if (isLastFriendPost()) html += '<button onclick="closeApp()">Close</button> ';
-  html += '<button onclick="nextItem()">' + (position == items.length - 1 ? 'Finish' : 'Next') + '</button>';
+  // Back, Close and Next all have the same width (visual interference, Week 10 lecture, slide 46)
+  if (position > start) html += '<button class="same" onclick="previousItem()">Back</button> ';
+  if (isLastFriendPost()) html += '<button class="same" onclick="closeApp()">Close</button> ';
+  html += '<button class="same" onclick="nextItem()">' + (position == items.length - 1 ? 'Finish' : 'Next') + '</button>';
 
   var note = 'friend';
   if (item.reel) note = 'reel';
