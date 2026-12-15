@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px;
+}
+#left {
+  width: 320px;
+}
+#phone {
+  width: 320px;
+  height: 640px;
+  border: 10px solid black;
+  border-radius: 30px;
+  background: white;
+  padding: 15px;
+  overflow: auto;
+}
+button {
+  padding: 8px 12px;
+  margin: 4px 0;
+  cursor: pointer;
+}
+.big {
+  display: block;
+  width: 100%;
+  padding: 12px;
+}
+.home {
+  background: black;
+  color: white;
+  height: 100%;
+  margin: -15px;
+  padding: 15px;
+  text-align: center;
+}
+.clock {
+  font-size: 50px;
+  margin: 20px 0;
+}
+.bus {
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.picture {
+  font-size: 90px;
+  text-align: center;
+  background: #f3e3c8;
+  padding: 30px 0;
+}
+.reel {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+.box {
+  display: inline-block;
+  width: 12px;
+  height: 6px;
+  margin-right: 2px;
+  background: #ccc;
+}
+.seen {
+  background: orangered;
+}
+.unread {
+  font-weight: bold;
+}
+.me {
+  text-align: right;
+  color: blue;
+}
+.small {
+  color: gray;
+  font-size: 13px;
+}
